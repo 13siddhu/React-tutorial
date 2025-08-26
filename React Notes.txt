@@ -1,0 +1,4 @@
+React Notes:
+
+Fragment(React.fragment) :  when we use direct div element then whenever we inspect it we see 2 div in that section so inorder to remove this we use the Fragment.
+
